@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hubungi Kami — SMA Nusantara</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/kontak.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="navbar" id="navbar">
+      <div class="container navbar-inner">
+        <a
+          href="../index.html"
+          class="brand"
+          aria-label="Beranda SMA Nusantara"
+        >
+          <span class="brand-icon" aria-hidden="true">🎓</span>
+          <span class="brand-text">SMA Nusantara</span>
+        </a>
+        <nav aria-label="Navigasi utama">
+          <ul class="nav-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="index.html#profil">Program</a></li>
+            <li><a href="berita.html">Berita</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="kontak.html" class="active">Kontak</a></li>
+          </ul>
+        </nav>
+        <div class="nav-actions">
+          <a href="ppdb.html" class="btn btn-primary nav-cta">PPDB 2026</a>
+          <button
+            type="button"
+            class="hamburger"
+            id="menuToggle"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+      <div class="mobile-menu" id="mobileMenu">
+        <ul>
+          <li><a href="../index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="../index.html#profil">Program</a></li>
+          <li><a href="berita.html">Berita</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="kontak.html" class="active">Kontak</a></li>
+        </ul>
+        <a href="ppdb.html" class="btn btn-primary btn-block">PPDB 2026</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="badge badge-amber">Kontak</span>
+          <h1>Hubungi Kami</h1>
+          <p>
+            Kami siap membantu menjawab pertanyaan Anda seputar informasi
+            sekolah, akademik, maupun PPDB.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-grid">
+          <div class="contact-info">
+            <div class="info-list">
+              <div class="info-card">
+                <div class="icon-circle" aria-hidden="true">📍</div>
+                <div>
+                  <h4>Alamat</h4>
+                  <p>Jl. Pendidikan No. 45, Jakarta Pusat</p>
+                </div>
+              </div>
+              <div class="info-card">
+                <div class="icon-circle" aria-hidden="true">📞</div>
+                <div>
+                  <h4>Telepon</h4>
+                  <p>(021) 555-0198</p>
+                </div>
+              </div>
+              <div class="info-card">
+                <div class="icon-circle" aria-hidden="true">✉️</div>
+                <div>
+                  <h4>Email</h4>
+                  <p>info@smanusantara.sch.id</p>
+                </div>
+              </div>
+              <div class="info-card">
+                <div class="icon-circle" aria-hidden="true">🕒</div>
+                <div>
+                  <h4>Jam Layanan</h4>
+                  <p>Senin &ndash; Jumat, 07:00 &ndash; 15:00 WIB</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="nama">Nama Lengkap</label>
+              <input
+                type="text"
+                id="nama"
+                name="nama"
+                placeholder="Masukkan nama Anda"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="nama@email.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="subjek">Subjek</label>
+              <input
+                type="text"
+                id="subjek"
+                name="subjek"
+                placeholder="Contoh: Tanya Informasi PPDB"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="pesan">Pesan</label>
+              <textarea
+                id="pesan"
+                name="pesan"
+                rows="5"
+                placeholder="Tulis pesan Anda di sini..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">
+              Kirim Pesan &rarr;
+            </button>
+            <p
+              class="form-status"
+              id="formStatus"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand brand-light">
+            <span class="brand-icon" aria-hidden="true">🎓</span>
+            <span class="brand-text">SMA Nusantara</span>
+          </a>
+          <p>Membentuk generasi cerdas, berkarakter, dan berprestasi unggul.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Tautan Cepat</h4>
+          <ul>
+            <li><a href="../index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="berita.html">Berita</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hubungi Kami</h4>
+          <ul>
+            <li>Jl. Pendidikan No. 45, Jakarta Pusat</li>
+            <li>(021) 555-0198</li>
+            <li>info@smanusantara.sch.id</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>&copy; 2026 SMA Nusantara. Hak Cipta Dilindungi.</p>
+        <a href="#navbar">Kembali ke Atas &uarr;</a>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

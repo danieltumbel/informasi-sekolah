@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Berita &amp; Pengumuman — SMA Nusantara</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/berita.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="navbar" id="navbar">
+      <div class="container navbar-inner">
+        <a
+          href="../index.html"
+          class="brand"
+          aria-label="Beranda SMA Nusantara"
+        >
+          <span class="brand-icon" aria-hidden="true">🎓</span>
+          <span class="brand-text">SMA Nusantara</span>
+        </a>
+        <nav aria-label="Navigasi utama">
+          <ul class="nav-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="index.html#profil">Program</a></li>
+            <li><a href="berita.html" class="active">Berita</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </nav>
+        <div class="nav-actions">
+          <a href="ppdb.html" class="btn btn-primary nav-cta">PPDB 2026</a>
+          <button
+            type="button"
+            class="hamburger"
+            id="menuToggle"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+      <div class="mobile-menu" id="mobileMenu">
+        <ul>
+          <li><a href="../index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="../index.html#profil">Program</a></li>
+          <li><a href="berita.html" class="active">Berita</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+        <a href="ppdb.html" class="btn btn-primary btn-block">PPDB 2026</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <span class="badge">Informasi Terkini</span>
+          <h1>Berita &amp; Pengumuman</h1>
+          <p>
+            Ikuti kabar prestasi, kegiatan sekolah, dan pengumuman resmi terbaru
+            dari SMA Nusantara.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <!-- Filter Kategori -->
+          <div
+            class="filter-bar"
+            role="group"
+            aria-label="Filter kategori berita"
+          >
+            <button type="button" class="filter-btn active" data-filter="semua">
+              Semua
+            </button>
+            <button type="button" class="filter-btn" data-filter="prestasi">
+              Prestasi
+            </button>
+            <button type="button" class="filter-btn" data-filter="kegiatan">
+              Kegiatan
+            </button>
+            <button type="button" class="filter-btn" data-filter="pengumuman">
+              Pengumuman
+            </button>
+          </div>
+
+          <div class="grid-3 news-grid" id="newsGrid">
+            <article class="news-card" data-category="prestasi">
+              <div class="news-thumb">
+                <img
+                  src="../img/berita/prestasi-olimpiade.jpg"
+                  alt="Siswa meraih medali emas olimpiade"
+                />
+                <span class="news-tag tag-amber">Prestasi</span>
+              </div>
+              <div class="news-body">
+                <time datetime="2026-12-18">18 Des 2026</time>
+                <h3>Siswa Raih Medali Emas Olimpiade Sains Nasional</h3>
+                <p>
+                  Tim olimpiade SMA Nusantara berhasil membawa pulang medali
+                  emas di ajang tingkat nasional bidang Astronomi dan
+                  Matematika.
+                </p>
+              </div>
+            </article>
+
+            <article class="news-card" data-category="kegiatan">
+              <div class="news-thumb">
+                <img
+                  src="../img/berita/pentas-seni.jpg"
+                  alt="Pentas seni tahunan"
+                />
+                <span class="news-tag tag-blue">Kegiatan</span>
+              </div>
+              <div class="news-body">
+                <time datetime="2026-12-14">14 Des 2026</time>
+                <h3>Kemeriahan Pentas Seni &amp; Budaya Tahunan 2026</h3>
+                <p>
+                  Seluruh siswa antusias menampilkan bakat seni, tari
+                  tradisional, dan musik dalam perayaan pentas seni tahunan.
+                </p>
+              </div>
+            </article>
+
+            <article class="news-card" data-category="pengumuman">
+              <div class="news-thumb">
+                <img
+                  src="../img/berita/pengumuman-rapor.jpg"
+                  alt="Pengumuman pembagian rapor"
+                />
+                <span class="news-tag tag-soft">Pengumuman</span>
+              </div>
+              <div class="news-body">
+                <time datetime="2026-12-10">10 Des 2026</time>
+                <h3>Pengumuman Jadwal Libur &amp; Pembagian Rapor Semester</h3>
+                <p>
+                  Informasi resmi jadwal ujian susulan, pembagian rapor, serta
+                  libur semester genap tahun ajaran 2026/2027.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="agenda-box">
+            <div class="agenda-title">📅 Agenda Mendatang</div>
+            <div class="agenda-list">
+              <div class="agenda-item">
+                <div class="agenda-date">
+                  <strong>12</strong><span>JAN</span>
+                </div>
+                <div>
+                  <h4>Rapat Pleno Komite &amp; Orang Tua</h4>
+                  <p>08:00 WIB &bull; Aula Utama</p>
+                </div>
+              </div>
+              <div class="agenda-item">
+                <div class="agenda-date">
+                  <strong>20</strong><span>JAN</span>
+                </div>
+                <div>
+                  <h4>Pekan Olahraga Antar Kelas</h4>
+                  <p>07:30 WIB &bull; Lapangan Utama</p>
+                </div>
+              </div>
+              <div class="agenda-item">
+                <div class="agenda-date">
+                  <strong>05</strong><span>FEB</span>
+                </div>
+                <div>
+                  <h4>Sosialisasi Seleksi Masuk PTN</h4>
+                  <p>09:00 WIB &bull; Ruang Multimedia</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand brand-light">
+            <span class="brand-icon" aria-hidden="true">🎓</span>
+            <span class="brand-text">SMA Nusantara</span>
+          </a>
+          <p>Membentuk generasi cerdas, berkarakter, dan berprestasi unggul.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Tautan Cepat</h4>
+          <ul>
+            <li><a href="../index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="berita.html">Berita</a></li>
+            <li><a href="galeri.html">Galeri</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hubungi Kami</h4>
+          <ul>
+            <li>Jl. Pendidikan No. 45, Jakarta Pusat</li>
+            <li>(021) 555-0198</li>
+            <li>info@smanusantara.sch.id</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>&copy; 2026 SMA Nusantara. Hak Cipta Dilindungi.</p>
+        <a href="#navbar">Kembali ke Atas &uarr;</a>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

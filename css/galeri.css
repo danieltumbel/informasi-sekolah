@@ -1,0 +1,7 @@
+.gallery-grid {
+  gap: 24px;
+}
+
+.gallery-item {
+  cursor: pointer;
+}
